@@ -1,0 +1,37 @@
+name: ocr_keyword_app
+description: 부동산 서류 OCR + 키워드 검색 Flutter 클라이언트
+publish_to: "none"
+version: 0.1.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # 카메라 / 갤러리
+  image_picker: ^1.1.2
+
+  # HTTP 통신
+  http: ^1.2.2
+  dio: ^5.7.0
+
+  # 상태관리 / 라우팅 (선택)
+  provider: ^6.1.2
+
+  # JSON / 모델
+  json_annotation: ^4.9.0
+
+  # UI
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  build_runner: ^2.4.13
+  json_serializable: ^6.8.0
+
+flutter:
+  uses-material-design: true

@@ -1,0 +1,28 @@
+# ===== FastAPI 서버 =====
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+python-multipart==0.0.9
+pydantic==2.9.2
+pydantic-settings==2.5.2
+
+# ===== 이미지 처리 =====
+opencv-python-headless==4.10.0.84
+numpy==1.26.4
+Pillow==10.4.0
+
+# ===== OCR 엔진 =====
+easyocr==1.7.2
+torch==2.4.1
+torchvision==0.19.1
+
+# ===== 오류 보정 (고도화) =====
+transformers==4.45.2
+sentencepiece==0.2.0
+
+# ===== 머신러닝 (파라미터 분류기) =====
+scikit-learn==1.5.2
+joblib==1.4.2
+
+# ===== 유틸 =====
+python-Levenshtein==0.25.1
+loguru==0.7.2
